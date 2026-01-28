@@ -1,0 +1,7 @@
+/node_modules
+
+/circuit/target/vk
+/circuit/target/vk_hash
+/circuit/target/Verifier.sol
+
+.env
