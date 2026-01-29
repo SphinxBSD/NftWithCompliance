@@ -3,5 +3,8 @@
 /circuit/target/vk
 /circuit/target/vk_hash
 /circuit/target/Verifier.sol
+/circuit/target/proof
+/circuit/target/public_inputs
+/circuit/target/circuit.gz
 
 .env

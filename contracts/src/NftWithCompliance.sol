@@ -22,9 +22,10 @@ contract NftWithCompliance is ERC721, Ownable {
 
     function safeComplianceMint(
         address _to,
-        bytes calldata _proof
+        bytes calldata _proof,
+        bytes32[] calldata _threshold
     ) public onlyOwner returns (uint256) {
-        bool proofValid = verifier.verify(_proof, new bytes32[](0));
+        bool proofValid = verifier.verify(_proof, _threshold);
         require(proofValid, "Invalid proof");
 
         uint256 tokenId = _nextTokenId++;
