@@ -4,6 +4,9 @@
 
 The project consists of an NFT contract that is compliant with the KYC_NSFW standard. It uses zk-SNARKs to verify the age of the user before minting the NFT.
 
+> Note: This project is a proof of concept and is not intended for production use.
+> Note: This project has enabled the ffi feature in foundry.toml, which allows the use of external libraries.
+
 ## How to run the project
 
 ### Install the dependencies
@@ -45,3 +48,9 @@ It will replace the solidity verifier in the `contracts` directory.
 Run the following command in the `contracts` directory:
 
 `forge build`
+
+## Test
+
+Run the following command in the `contracts` directory:
+
+`forge test`
