@@ -22,6 +22,24 @@ The versions used are:
 
 It's very important to have the correct versions of the dependencies installed in your machine, otherwise the project will not work, because compatibility issues between versions.
 
+### Compile the circuit
+
+Run the following command in the `circuit` directory:
+
+`nargo compile`
+
+Once you have run the command, you will see a `target` directory in the `circuit` directory. This directory contains the compiled circuit.
+
+Then you have to generate the verification key with the following command:
+
+`bb write_vk --verifier_target evm -b ./target/circuit.json -o ./target`
+
+Finally you have to generate a solidity verifier with the following command:
+
+`bb write_solidity_verifier --verifier_target evm -k ./target/vk -o ../contracts/src/Verifier.sol`
+
+It will replace the solidity verifier in the `contracts` directory.
+
 ### Compile the contracts
 
 Run the following command in the `contracts` directory:
